@@ -1,0 +1,8 @@
+# Chi dua ma nguon va huong dan len GitHub; khong dua ban ve (co thong tin rieng)
+*
+!*/
+!*.lsp
+!*.LSP
+!*.md
+!bang-doi-chieu-mau.csv
+!.gitignore
